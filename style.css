@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ffe4ed, #fff0f5, #ffd6e5);
+    font-family: 'DM Sans', sans-serif;
+    padding: 25px;
+    overflow-x: hidden;
+}
+
+.hearts {
+    position: fixed;
+    top: 30px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: #e78ba9;
+    font-size: 25px;
+    letter-spacing: 15px;
+    animation: float 3s infinite ease-in-out;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.75);
+    width: 100%;
+    max-width: 470px;
+    padding: 45px 35px;
+    text-align: center;
+    border-radius: 25px;
+    box-shadow: 0 15px 45px rgba(201, 104, 139, 0.15);
+    border: 1px solid white;
+    animation: appear 1s ease;
+}
+
+.cake {
+    font-size: 65px;
+    margin-bottom: 15px;
+    animation: bounce 2s infinite;
+}
+
+.subtitle {
+    color: #d17a99;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    color: #704254;
+    font-size: 43px;
+    line-height: 1.25;
+    margin-bottom: 20px;
+}
+
+h1 span {
+    color: #e58aaa;
+}
+
+.description {
+    color: #98717f;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+button {
+    background: #e78ba9;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: inherit;
+}
+
+button:hover {
+    background: #d56f91;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(213, 111, 145, 0.3);
+}
+
+.message {
+    margin-top: 25px;
+    padding: 25px 20px;
+    background: #fff0f5;
+    border: 1px dashed #e7a0b7;
+    border-radius: 18px;
+    animation: appear 0.7s ease;
+}
+
+.message h2 {
+    color: #d8799a;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 15px;
+}
+
+.message p {
+    white-space: pre-line;
+    color: #896574;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.flower {
+    margin-top: 18px;
+    font-size: 25px;
+}
+
+.hidden {
+    display: none;
+}
+
+.footer {
+    color: #c18a9e;
+    font-size: 11px;
+    margin-top: 30px;
+}
+
+.confetti-piece {
+    position: fixed;
+    top: -20px;
+    z-index: 10;
+    pointer-events: none;
+    animation: fall 3s linear forwards;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 35px 22px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+}
